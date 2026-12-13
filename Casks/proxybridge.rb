@@ -1,6 +1,6 @@
 cask "proxybridge" do
-  version "1.11.0"
-  sha256 "eb916ba081372fe280ca755b21967e4d5edbefcd392184b65cff6374835475d7"
+  version "1.11.1"
+  sha256 "87e59260ce07c8f0d52d505fd7d7e7a670886acac2818b3e332df8df643c5d09"
 
   url "https://github.com/fejxc/ProxyBridge/releases/download/v#{version}/ProxyBridge-#{version}-universal.dmg"
   name "ProxyBridge"
